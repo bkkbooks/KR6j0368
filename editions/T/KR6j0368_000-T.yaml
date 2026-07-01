@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6j0368/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 轉法輪菩薩摧魔怨敵法
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T20/T20n1150.xml
+    old_id: T20n1150
+hash: sha256:1055ca5bc0004c3cff3aeb56a7e1c68fde058cd602fa1b8660a70c907e973bb5

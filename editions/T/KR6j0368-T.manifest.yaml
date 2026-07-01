@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6j0368/T/v1
+canonical_location: https://kanripo.org/bkk/KR6j0368/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 轉法輪菩薩摧魔怨敵法
+  identifiers:
+    krp: KR6j0368
+    cbeta: T20n1150
+    cbeta_old_id: T20n1150
+    authorityid: CA0004157
+    json_key: T1150
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T20/T20n1150.xml
+    old_id: T20n1150
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0368_000-T.yaml, hash: 'sha256:1055ca5bc0004c3cff3aeb56a7e1c68fde058cd602fa1b8660a70c907e973bb5'}
+  - {seq: 1, filename: KR6j0368_001-T.yaml, hash: 'sha256:593778f440106d8af3b59f5668a5f35721bde573d315faaf914cb5fa9ff144da'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6j0368_000-T.markers.yaml, hash: 'sha256:492af2acd35201fea53df6ae5993c8ba9355bc64ae1e09375fa6f7e06ab4142b'}
+  - {seq: 1, role: markers, filename: assets/KR6j0368_001-T.markers.yaml, hash: 'sha256:2a5cc9e8f435450f1f13242db3a467dabaac70d5dfcdf7f4badde2db7f486dc8'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0368_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 1357
+  label: 轉法輪菩薩摧魔怨敵法
+  type: juan
+  level: 1
+hash: sha256:b37b65e4bad68f7f281d2d0ab558e1d173404a9c8aa1da14def0b269aa6e3799
