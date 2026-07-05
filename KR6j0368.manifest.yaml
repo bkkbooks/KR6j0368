@@ -25,9 +25,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0368_000.yaml, hash: 'sha256:1055ca5bc0004c3cff3aeb56a7e1c68fde058cd602fa1b8660a70c907e973bb5'}
-  - {seq: 1, filename: KR6j0368_001.yaml, hash: 'sha256:7df23113cdfd4c94ee3eda0446d3b220342f68cf169cf07aa2ee988bb2eac849'}
+  - {seq: 1, filename: KR6j0368_001.yaml, hash: 'sha256:593778f440106d8af3b59f5668a5f35721bde573d315faaf914cb5fa9ff144da'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0368_001.markers.yaml, hash: 'sha256:aead4c37b84726cfca51ca0b27cf9cfbc2b5a196039d2d633607c5d5fc1cf1b7'}
+  - {seq: 0, role: markers, filename: assets/KR6j0368_000.markers.yaml, hash: 'sha256:1356729141f05001c774f9b4e0bf9f70fbf11b547d6493109ce3ffad24116257'}
+  - {seq: 1, role: markers, filename: assets/KR6j0368_001.markers.yaml, hash: 'sha256:23f3f0a59767273455fa2f4de5e0adc96d61b6dc7699628655bdf55c511fec83'}
 table_of_contents:
 - ref:
     seq: 1
@@ -39,7 +40,4 @@ table_of_contents:
   label: 轉法輪菩薩摧魔怨敵法
   type: juan
   level: 1
-hash: sha256:af82174fafadd158795a021d62949131105b747e717b87b73346c6ee1093c70d
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:46078e041db7b98f9af3ab9711698c11455fca8d89e6963d3fa3d4a9643ff498
